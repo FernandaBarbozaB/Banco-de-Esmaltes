@@ -26,7 +26,6 @@ Responsável por registrar os itens da coleção.
 | `cor` | `TEXT` | Tonalidade ou cor predominante |
 | `marca` | `TEXT` | Fabricante ou marca do produto |
 
-*(Nota: Caso existam colunas extras na sua tabela, como acabamento ou quantidade, basta adicioná-las na tabela acima.)*
 
 ### Funcionamento da Integração
 A comunicação com o banco é feita diretamente pela biblioteca `sqlite3`:
