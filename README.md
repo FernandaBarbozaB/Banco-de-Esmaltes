@@ -8,7 +8,7 @@ Sistema desktop desenvolvido em **Python** para gerenciamento e catalogação de
 
 * **Python 3**
 * **SQLite3** (banco de dados relacional embutido — arquivo `esmaltes.db`)
-* **Tkinter / ttk** (interface gráfica nativa do Python)[cite: 3]
+* **Tkinter / ttk** (interface gráfica nativa do Python)
 
 ---
 
@@ -17,7 +17,7 @@ Sistema desktop desenvolvido em **Python** para gerenciamento e catalogação de
 O sistema armazena as informações localmente no arquivo **`esmaltes.db`**
 
 ### Tabela: `esmaltes`
-Responsável por registrar os itens da coleção[cite: 2].
+Responsável por registrar os itens da coleção.
 
 | Coluna | Tipo | Descrição |
 | :--- | :--- | :--- |
@@ -38,29 +38,29 @@ A comunicação com o banco é feita diretamente pela biblioteca `sqlite3`:
 
 ## 📂 Estrutura do Projeto
 
-* `esmaltes.db` — Arquivo do banco de dados SQLite[cite: 1, 2, 3].
-* `interface.py` — Aplicação principal com interface gráfica em Tkinter (paleta personalizada em tons de rosa)[cite: 1, 3].
-* `banco.py` — Script de conexão e inserção direta de registros no banco via terminal[cite: 1, 2].
-* `cadastrar.py` / `interacao.py` / `programa.py` / `teste.py` — Módulos auxiliares e testes de lógica/interação do sistema[cite: 1].
+* `esmaltes.db` — Arquivo do banco de dados SQLite.
+* `interface.py` — Aplicação principal com interface gráfica em Tkinter (paleta personalizada em tons de rosa).
+* `banco.py` — Script de conexão e inserção direta de registros no banco via terminal.
+* `cadastrar.py` / `interacao.py` / `programa.py` / `teste.py` — Módulos auxiliares e testes de lógica/interação do sistema.
 
 ---
 
 ## 🖼️ Demonstração do Sistema
 
 ### 1. Interface Inicial
-Tela principal do sistema de gerenciamento de esmaltes[cite: 1, 3].
+Tela principal do sistema de gerenciamento de esmaltes.
 ![Interface Inicial](./interface)
 
 ### 2. Teste de Cadastro
-Preenchimento dos campos para inclusão de um novo item no banco de dados[cite: 1, 2].
+Preenchimento dos campos para inclusão de um novo item no banco de dados.
 ![Teste de Cadastro](./teste%20de%20cadastro)
 
 ### 3. Teste de Registro ("Pitaya")
-Exemplo prático de inserção e validação do esmalte *Pitaya* no sistema[cite: 1].
+Exemplo prático de inserção e validação do esmalte *Pitaya* no sistema.
 ![Teste Pitaya](./teste%20pitaya)
 
 ### 4. Interface Completa
-Visualização do sistema em funcionamento com os dados devidamente listados e atualizados na tabela[cite: 1, 3].
+Visualização do sistema em funcionamento com os dados devidamente listados e atualizados na tabela.
 ![Interface Completa](./interface%20completa)
 
 ---
