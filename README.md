@@ -6,15 +6,15 @@ Sistema desktop desenvolvido em **Python** para gerenciamento e catalogação de
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **Python 3**[cite: 2, 3]
-* **SQLite3** (banco de dados relacional embutido — arquivo `esmaltes.db`)[cite: 1, 2, 3]
+* **Python 3**
+* **SQLite3** (banco de dados relacional embutido — arquivo `esmaltes.db`)
 * **Tkinter / ttk** (interface gráfica nativa do Python)[cite: 3]
 
 ---
 
 ## 🗄️ Estrutura do Banco de Dados
 
-O sistema armazena as informações localmente no arquivo **`esmaltes.db`**[cite: 1, 2, 3]. 
+O sistema armazena as informações localmente no arquivo **`esmaltes.db`**
 
 ### Tabela: `esmaltes`
 Responsável por registrar os itens da coleção[cite: 2].
@@ -22,17 +22,17 @@ Responsável por registrar os itens da coleção[cite: 2].
 | Coluna | Tipo | Descrição |
 | :--- | :--- | :--- |
 | `id` | `INTEGER` | Identificador único do registro (Chave Primária / Auto-incremento) |
-| `nome` | `TEXT` | Nome comercial do esmalte (ex: *Pitaya*)[cite: 1, 2] |
-| `cor` | `TEXT` | Tonalidade ou cor predominante[cite: 2] |
-| `marca` | `TEXT` | Fabricante ou marca do produto[cite: 2] |
+| `nome` | `TEXT` | Nome comercial do esmalte (ex: *Pitaya*) |
+| `cor` | `TEXT` | Tonalidade ou cor predominante |
+| `marca` | `TEXT` | Fabricante ou marca do produto |
 
 *(Nota: Caso existam colunas extras na sua tabela, como acabamento ou quantidade, basta adicioná-las na tabela acima.)*
 
 ### Funcionamento da Integração
-A comunicação com o banco é feita diretamente pela biblioteca `sqlite3`[cite: 2, 3]:
-1. **Conexão:** Realizada via `sqlite3.connect("esmaltes.db")`[cite: 2, 3].
-2. **Inserção de Dados:** Utiliza queries parametrizadas (`INSERT INTO esmaltes (nome, cor, marca) VALUES (?, ?, ?)`) para garantir a integridade e evitar falhas na gravação[cite: 2].
-3. **Atualização em Tempo Real:** A interface gráfica consulta o banco e atualiza automaticamente a tabela visual (`ttk.Treeview`) sempre que um novo esmalte é cadastrado, editado ou removido[cite: 3].
+A comunicação com o banco é feita diretamente pela biblioteca `sqlite3`:
+1. **Conexão:** Realizada via `sqlite3.connect("esmaltes.db")`.
+2. **Inserção de Dados:** Utiliza queries parametrizadas (`INSERT INTO esmaltes (nome, cor, marca) VALUES (?, ?, ?)`) para garantir a integridade e evitar falhas na gravação.
+3. **Atualização em Tempo Real:** A interface gráfica consulta o banco e atualiza automaticamente a tabela visual (`ttk.Treeview`) sempre que um novo esmalte é cadastrado, editado ou removido.
 
 ---
 
